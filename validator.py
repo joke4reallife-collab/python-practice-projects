@@ -20,7 +20,6 @@ print(is_positive(10))                    # True
 print(is_positive(-5))                    # False
 
 
-
 def is_valid_email(email):
     return '@' in email and '.' in email
 
